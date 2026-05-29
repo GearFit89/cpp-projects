@@ -1,0 +1,19 @@
+cmake_minimum_required(VERSION 3.15) # Set the minimum version of CMake required
+project(MyCplusplusProject) # Define the name of your project here
+
+set(CMAKE_CXX_STANDARD 17) # Use C++17 standard for structured bindings
+set(CMAKE_CXX_STANDARD_REQUIRED ON) # Ensure the compiler supports C++17
+
+find_package(nlohmann_json CONFIG REQUIRED) # Locate the JSON library installed via vcpkg
+# find_package(AnotherLibrary CONFIG REQUIRED) # Place additional vcpkg libraries here
+
+set(SOURCE_FILES 
+    main.cpp 
+    # utils.cpp 
+    # database.cpp
+) # List all your .cpp files here to be compiled together
+
+add_executable(my_application ${SOURCE_FILES}) # Create the executable from source files
+
+target_link_libraries(my_application PRIVATE nlohmann_json::nlohmann_json) # Link JSON library
+# target_link_libraries(my_application PRIVATE AnotherLibrary::AnotherLibrary) # Link others here
