@@ -97,9 +97,9 @@ int Deck::shuffle( vector<UnoCard>& deck) { // Define function taking vector by 
         size_t j = distribution(generator); // Pick a random index j within the valid range
         
          swap(deck[i], deck[j]); // Swap the element at i with the element at the random index j
-    } // End of shuffle loop
+    } 
     return 1;
-} // End of function
+} 
 int Deck::restart(){
     if(cards.empty())return -1;
     discarded.clear();

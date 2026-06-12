@@ -39,9 +39,9 @@ string Hand::getDisplay(){
 int Hand::perFormTurn(){
     
 UnoCard card_ptr = null_ptr; // the current to be played
-       const string res = askUser("Select a card to play \n either type in the value [?] or the index.");
-       if(currentHand->checkCard(res, card_ptr)  ){
-        card_ptr->action();
+       const string response = askUser("Select a card to play \n either type in the value [?] or the index.");
+       if(currentHand->checkCard(response, card_ptr)  ){
+        card_ptr-> action();
           // the defualt action 
 
        };
